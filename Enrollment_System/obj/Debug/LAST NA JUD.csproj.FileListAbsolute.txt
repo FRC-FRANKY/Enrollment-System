@@ -1,0 +1,45 @@
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\bin\Debug\LAST NA JUD.exe.config
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\bin\Debug\LAST NA JUD.exe
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\bin\Debug\LAST NA JUD.pdb
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.csproj.AssemblyReference.cache
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Form1.resources
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Properties.Resources.resources
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.SubjectEntry.resources
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.csproj.GenerateResource.cache
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.csproj.CoreCompileInputs.cache
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.exe
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.pdb
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Subject_Schedule_Entry.resources
+C:\Users\April29\Desktop\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Student_Schedule_Entry.resources
+D:\ALY\LAST NA JUD\LAST NA JUD\bin\Debug\LAST NA JUD.exe.config
+D:\ALY\LAST NA JUD\LAST NA JUD\bin\Debug\LAST NA JUD.exe
+D:\ALY\LAST NA JUD\LAST NA JUD\bin\Debug\LAST NA JUD.pdb
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.csproj.AssemblyReference.cache
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Form1.resources
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Properties.Resources.resources
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Student_Schedule_Entry.resources
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.Subject_Schedule_Entry.resources
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST_NA_JUD.SubjectEntry.resources
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.csproj.GenerateResource.cache
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.csproj.CoreCompileInputs.cache
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.exe
+D:\ALY\LAST NA JUD\LAST NA JUD\obj\Debug\LAST NA JUD.pdb
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST NA JUD.exe
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST NA JUD.pdb
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST NA JUD.csproj.AssemblyReference.cache
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST_NA_JUD.Form1.resources
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST_NA_JUD.Properties.Resources.resources
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST_NA_JUD.Student_Schedule_Entry.resources
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST_NA_JUD.Subject_Schedule_Entry.resources
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST_NA_JUD.SubjectEntry.resources
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST NA JUD.csproj.GenerateResource.cache
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\LAST NA JUD.exe.config
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\LAST NA JUD.exe
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\LAST NA JUD.pdb
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST NA JUD.csproj.CoreCompileInputs.cache
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\System.Resources.Extensions.dll
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\obj\Debug\LAST NA .CB6B5191.Up2Date
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\Resources\Subject_Entry.png
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\Resources\Subject_Schedule.png
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\Resources\Students_Enrollment.png
+C:\Users\April29\Desktop\LAST NA JUD\Enrollment_System\bin\Debug\Resources\School-Logo.png
